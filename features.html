@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muslim Essential Hub - Features</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#f5f8ff;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 50px;
+background:linear-gradient(90deg,#002c6d,#0b3d91,#1e5edb);
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 5px 20px rgba(0,0,0,.2);
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:80px;
+height:80px;
+border-radius:50%;
+border:3px solid white;
+animation:floatLogo 3s infinite ease-in-out;
+}
+
+.logo h2{
+color:white;
+font-size:24px;
+}
+
+@keyframes floatLogo{
+0%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+100%{transform:translateY(0);}
+}
+
+.nav-links{
+display:flex;
+gap:25px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+font-size:18px;
+padding:8px 15px;
+border-radius:6px;
+transition:.4s;
+}
+
+.nav-links a:hover{
+background:white;
+color:#0b3d91;
+transform:translateY(-3px);
+}
+
+/* HERO SECTION */
+
+.hero{
+height:80vh;
+background:
+linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+url('https://images.unsplash.com/photo-1519817914152-22f90e8d7c61?w=1600');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero-content{
+animation:fadeUp 2s;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+max-width:700px;
+margin:auto;
+line-height:1.8;
+}
+
+.hero button{
+margin-top:25px;
+padding:12px 30px;
+border:none;
+background:#ffd700;
+color:#000;
+font-size:18px;
+border-radius:30px;
+cursor:pointer;
+transition:.4s;
+}
+
+.hero button:hover{
+transform:scale(1.1);
+}
+
+/* FEATURES */
+
+.section-title{
+text-align:center;
+padding:70px 20px 20px;
+}
+
+.section-title h2{
+font-size:45px;
+color:#0b3d91;
+}
+
+.grid{
+max-width:1300px;
+margin:auto;
+padding:30px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+transition:.5s;
+animation:fadeUp 1s;
+}
+
+.card:hover{
+transform:translateY(-15px);
+}
+
+.card img{
+width:100%;
+height:240px;
+object-fit:cover;
+transition:.6s;
+}
+
+.card:hover img{
+transform:scale(1.1);
+}
+
+.card-content{
+padding:20px;
+}
+
+.card h3{
+color:#0b3d91;
+margin-bottom:10px;
+}
+
+.card p{
+line-height:1.8;
+color:#555;
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* FOOTER */
+
+.footer{
+margin-top:70px;
+background-color: blue;
+color:white;
+text-align:center;
+padding:40px 20px;
+}
+
+.footer img{
+width:80px;
+height:80px;
+border-radius:50%;
+margin-bottom:15px;
+}
+
+.footer h2{
+margin-bottom:10px;
+}
+
+.footer p{
+opacity:.8;
+}
+
+.footer hr{
+margin:20px auto;
+width:80%;
+border:1px solid blue;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div class="logo">
+    <img src="https://images.unsplash.com/photo-1519817650390-64a93db51149?w=500&auto=format&fit=crop&q=80" alt="Logo">
+  </div>
+
+  <div class="nav-links">
+    <a href="Home.html">Home</a>
+    <a href="About-us.html">About</a>
+    <a href="Shop.html">Shop</a>
+    <a href="Servies.html">Services</a>
+    <a href="Contact.html">Contact</a>
+    <a href="features.html">Features</a>
+  </div>
+</div>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Muslim Essential Hub</h1>
+
+<p>
+Your trusted platform for Islamic lifestyle products,
+quality services and community support around the world.
+</p>
+
+<button>Explore Now</button>
+
+</div>
+
+</section>
+
+<!-- FEATURES -->
+
+<div class="section-title">
+<h2>Our Features</h2>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1564769625905-50e93615e769?w=900" alt="">
+<div class="card-content">
+<h3>Beautiful Mosques</h3>
+<p>Inspirational Islamic architecture and spiritual environments.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?w=900" alt="">
+<div class="card-content">
+<h3>Islamic Lifestyle</h3>
+<p>Products and services designed for Muslims worldwide.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519817650390-64a93db51149?w=900" alt="">
+<div class="card-content">
+<h3>Global Community</h3>
+<p>Connecting Muslims through trusted services and support.</p>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512632578888-169bbbc64f33?w=900" alt="">
+<div class="card-content">
+<h3>Quality Assurance</h3>
+<p>Reliable products with quality and customer satisfaction.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=900" alt="">
+<div class="card-content">
+<h3>Fast Services</h3>
+<p>Quick delivery and dependable support whenever needed.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?w=900" alt="">
+<div class="card-content">
+<h3>Affordable Solutions</h3>
+<p>Best quality at reasonable prices for every Muslim family.</p>
+</div>
+</div>
+
+</div>
+
+<!-- FOOTER -->
+
+<div class="footer">
+
+<h2>Muslim Essential Hub</h2>
+
+<p>Your Trusted Islamic Lifestyle & Services Platform</p>
+</div>
+
+</body>
+</html>

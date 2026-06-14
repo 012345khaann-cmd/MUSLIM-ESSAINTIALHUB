@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MUSLIM ESSENTIAL HUB - Services</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* BODY */
+body{
+    background:linear-gradient(135deg,#f4f7ff,#e9f0ff);
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+/* NAVBAR (SAME AS YOURS) */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:linear-gradient(90deg,#0b3d91,#1e5edb);
+    padding:12px 30px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.logo img{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    object-fit:cover;
+    animation:logoAnim 6s infinite alternate ease-in-out;
+}
+
+@keyframes logoAnim{
+    from{
+        transform:rotate(0deg) scale(1);
+    }
+    to{
+        transform:rotate(360deg) scale(1.1);
+    }
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    padding:6px 10px;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    background:white;
+    color:#0b3d91;
+}
+
+/* MAIN CONTENT */
+.main-content{
+    flex:1;
+}
+
+/* TITLE */
+.title{
+    text-align:center;
+    padding:60px 20px 30px;
+    animation:fadeUp 1s ease;
+}
+
+.title h1{
+    color:#0b3d91;
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.title p{
+    color:#444;
+    font-size:18px;
+    max-width:700px;
+    margin:auto;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    max-width:1200px;
+    margin:auto;
+    padding:30px;
+}
+
+/* CARD */
+.card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.12);
+    transition:0.5s;
+    animation:fadeUp 1s ease;
+}
+
+.card:hover{
+    transform:translateY(-12px) scale(1.03);
+    box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+.img{
+    height:220px;
+    overflow:hidden;
+}
+
+.img img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:0.7s;
+}
+
+.card:hover img{
+    transform:scale(1.15);
+}
+
+.card h3{
+    padding:15px 15px 8px;
+    color:#0b3d91;
+    font-size:22px;
+}
+
+.card p{
+    padding:0 15px 20px;
+    color:#555;
+    line-height:1.6;
+}
+
+/* FOOTER (SAME COLOR AS NAVBAR) */
+.footer{
+    text-align:center;
+    background:linear-gradient(90deg,#0b3d91,#1e5edb);
+    color:white;
+    padding:25px;
+    margin-top:auto;
+}
+
+.footer h2{
+    margin-bottom:10px;
+}
+
+/* ANIMATIONS */
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .title h1{
+        font-size:30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+
+    <div class="logo">
+        <img src="https://images.unsplash.com/photo-1519817650390-64a93db51149?w=500&auto=format&fit=crop&q=80" alt="Logo">
+    </div>
+
+    <div class="nav-links">
+        <a href="Home.html">Home</a>
+        <a href="About-us.html">About</a>
+        <a href="Shop.html">Shop</a>
+        <a href="Servies.html">Services</a>
+        <a href="Contact.html">Contact</a>
+        <a href="features.html">Features</a>
+    </div>
+
+</div>
+
+<div class="main-content">
+
+    <!-- TITLE -->
+    <div class="title">
+        <h1>Muslim Essential Hub Services</h1>
+        <p>
+            A trusted Islamic platform providing essential services,
+            community support, halal lifestyle solutions and educational guidance.
+        </p>
+    </div>
+
+    <!-- SERVICES GRID -->
+    <div class="grid">
+
+        <!-- CARD 1 -->
+        <div class="card">
+            <div class="img">
+                <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=1200&auto=format&fit=crop&q=80" alt="Community Support">
+            </div>
+            <h3>Community Support</h3>
+            <p>Helping families and individuals through social welfare and community assistance programs.</p>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="card">
+            <div class="img">
+                <img src="https://images.unsplash.com/photo-1585036156171-384164a8c675?w=1200&auto=format&fit=crop&q=80" alt="Islamic Guidance">
+            </div>
+            <h3>Islamic Guidance</h3>
+            <p>Authentic Islamic knowledge, counseling and guidance for everyday life.</p>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="card">
+            <div class="img">
+                <img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?w=1200&auto=format&fit=crop&q=80" alt="Halal Services">
+            </div>
+            <h3>Halal Services</h3>
+            <p>Verified halal lifestyle solutions and trusted service recommendations.</p>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="card">
+            <div class="img">
+                <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1200&auto=format&fit=crop&q=80" alt="Educational Help">
+            </div>
+            <h3>Educational Help</h3>
+            <p>Supporting both Islamic and modern education for students and families.</p>
+        </div>
+
+        <!-- CARD 5 -->
+        <div class="card">
+            <div class="img">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200&auto=format&fit=crop&q=80" alt="Career Support">
+            </div>
+            <h3>Career Support</h3>
+            <p>Career counseling, skill development and professional growth opportunities.</p>
+        </div>
+
+        <!-- CARD 6 -->
+        <div class="card">
+            <div class="img">
+                <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1200&auto=format&fit=crop&q=80" alt="Business Consulting">
+            </div>
+            <h3>Business Consulting</h3>
+            <p>Guidance for halal businesses, entrepreneurship and financial planning.</p>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <h2>Muslim Essential Hub</h2>
+    <p>Your Trusted Islamic Lifestyle & Services Platform</p>
+</div>
+
+</body>
+</html>
